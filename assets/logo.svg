@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" fill="none" role="img" aria-label="CityCycle logo">
+  <title>CityCycle logo</title>
+  <g id="icon" transform="translate(10,10)">
+    <!-- left wheel -->
+    <circle cx="28" cy="44" r="12" stroke="#00e0b8" stroke-width="3" fill="none"></circle>
+    <!-- right wheel -->
+    <circle cx="76" cy="44" r="12" stroke="#00e0b8" stroke-width="3" fill="none"></circle>
+    <!-- connecting frame -->
+    <path d="M28 44 L52 20 L76 44" stroke="#00e0b8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+    <!-- head / connector -->
+    <circle cx="52" cy="20" r="3" fill="#00e0b8"></circle>
+  </g>
+
+  <!-- brand name: positioned to the right so it fits well -->
+  <text x="110" y="52" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700" fill="#004d40">CityCycle</text>
+</svg>

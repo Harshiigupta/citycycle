@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CityCycle — Galaxy Ultra Premium</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<!--<script>
+const slider = document.querySelector('.swipe-slider .slides');
+let startX = 0;
+let isDown = false;
+
+slider.addEventListener('mousedown', e => { isDown = true; startX = e.pageX; });
+slider.addEventListener('mouseup', e => { handleSwipe(e.pageX); isDown = false; });
+slider.addEventListener('mouseleave', e => { if(isDown) handleSwipe(e.pageX); isDown = false; });
+slider.addEventListener('mousemove', e => { if(!isDown) return; });
+
+slider.addEventListener('touchstart', e => { startX = e.touches[0].clientX; });
+slider.addEventListener('touchend', e => { handleSwipe(e.changedTouches[0].clientX); });
+
+function handleSwipe(endX) {
+  const delta = endX - startX;
+  if(Math.abs(delta) < 40) return; // threshold
+  const slides = ['slide1','slide2','slide3'];
+  let current = slides.find(id => document.getElementById(id).checked);
+  let index = slides.indexOf(current);
+  if(delta < 0) index = (index + 1) % slides.length; // swipe left
+  else index = (index - 1 + slides.length) % slides.length; // swipe right
+  document.getElementById(slides[index]).checked = true;
+}
+</script> -->
+
+<body>
+
+  <!-- THEME TOGGLE (CSS-only) -->
+  <input type="checkbox" id="theme-toggle" hidden />
+  <div class="theme-toggle-wrap">
+    <label for="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+      <span class="sun">☀️</span>
+      <span class="moon">🌙</span>
+    </label>
+  </div>
+
+  <div class="wrapper">
+
+    <header class="header glass">
+      <div class="container header-inner">
+        <div class="logo-area">
+          <img src="assets/logo.svg" class="logo-img" alt="CityCycle logo" />
+        </div>
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#how">How it Works</a>
+          <a href="#screens">App</a>
+          <a href="#impact">Impact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero ultra-bg">
+        <!-- Optional floating particles -->
+        <div class="particle" style="top:10%; left:20%; animation-duration:12s;"></div>
+        <div class="particle" style="top:50%; left:70%; animation-duration:15s;"></div>
+        <div class="particle" style="top:80%; left:30%; animation-duration:18s;"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-text fade-in">
+            <h1 class="glow-text animate-letters"><span>E</span><span>c</span><span>o</span>-<span>S</span><span>m</span><span>a</span><span>r</span><span>t</span> 
+              <span>R</span><span>i</span><span>d</span><span>e</span><span>s</span>, 
+              <span>M</span><span>a</span><span>d</span><span>e</span> <span>f</span><span>o</span><span>r</span>          
+                                     <span>Y</span><span>o</span><span>u</span><span>r</span> <span>D</span><span>a</span><span>y</span>
+            </h1></h1>
+            <p class="lead">CityCycle — intelligent routing, live alerts and a smooth rider experience with minimal emissions.</p>
+            <div class="buttons">
+              <a href="#" class="btn neon">Download App</a>
+              <a href="#features" class="btn outline">Learn More</a>
+            </div>
+
+            <div class="kpis">
+              <div class="kpi hover-lift"><strong>1,254</strong><span>Rides / day</span></div>
+              <div class="kpi hover-lift"><strong>1.2Tg</strong><span>CO₂ saved</span></div>
+              <div class="kpi hover-lift"><strong>98%</strong><span>Happy riders</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual fade-in">
+            <img src="assets/cyclist.svg" alt="Cyclist illustration" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <h2 class="section-title glow-text">Premium Features</h2>
+        <div class="container grid4">
+          <article class="card glass hover-card">
+            <div class="icon"><img src="assets/icons/suggestions.svg" alt="suggestions" /></div>
+            <h3>Smart Ride Suggestions</h3>
+            <p class="muted">Personalized safer routes using traffic, bike lanes and preferences.</p>
+            <div class="badge">AI Powered</div>
+          </article>
+
+          <article class="card glass hover-card">
+            <div class="icon"><img src="assets/icons/route.svg" alt="route" /></div>
+            <h3>Route Planning</h3>
+            <p class="muted">Plan multi-stop trips and optimize for time, distance, or safety.</p>
+            <div class="badge">Optimize</div>
+          </article>
+
+          <article class="card glass hover-card">
+            <div class="icon"><img src="assets/icons/weather.svg" alt="weather" /></div>
+            <h3>Weather & Safety Alerts</h3>
+            <p class="muted">Real-time weather and hazard warnings so you stay prepared.</p>
+            <div class="badge">Live</div>
+          </article>
+
+          <article class="card glass hover-card">
+            <div class="icon"><img src="assets/icons/stats.svg" alt="stats" /></div>
+            <h3>Ride Stats & History</h3>
+            <p class="muted">Track distance, calories, CO₂ saved and personal progress.</p>
+            <div class="badge">Insights</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="how" class="how">
+        <h2 class="section-title glow-text">How It Works</h2>
+        <div class="container steps">
+          <div class="step glass hover-card">
+            <div class="num">1</div>
+            <h4>Plan</h4>
+            <p class="muted">Add destinations, timings and preferences on the app.</p>
+          </div>
+          <div class="step glass hover-card">
+            <div class="num">2</div>
+            <h4>Get Suggestions</h4>
+            <p class="muted">Receive tailored route recommendations for safety and eco impact.</p>
+          </div>
+          <div class="step glass hover-card">
+            <div class="num">3</div>
+            <h4>Ride Safely</h4>
+            <p class="muted">Turn-by-turn guidance, hazard alerts and live ETA.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="screens" class="screens">
+        <h2 class="section-title glow-text">App Screens</h2>
+
+        <!-- radio controls (hidden) -->
+        <input type="radio" name="slide" id="slide1" checked hidden>
+        <input type="radio" name="slide" id="slide2" hidden>
+        <input type="radio" name="slide" id="slide3" hidden>
+
+        <div class="container slider-wrap swipe-slider">
+          <div class="slides">
+            <div class="slide slide-1">
+              <div class="phone mock">
+                <div class="mock-head">Map & Route</div>
+                <div class="mock-body">Map preview with safe-route highlighted</div>
+              </div>
+            </div>
+
+            <div class="slide slide-2">
+              <div class="phone mock">
+                <div class="mock-head">Live Guidance</div>
+                <div class="mock-body">Turn-by-turn, hazard alerts & ETA</div>
+              </div>
+            </div>
+
+            <div class="slide slide-3">
+              <div class="phone mock">
+                <div class="mock-head">Stats</div>
+                <div class="mock-body">Distance, CO₂ saved and weekly trends</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dots">
+            <label for="slide1" class="dot" aria-label="Slide 1"></label>
+            <label for="slide2" class="dot" aria-label="Slide 2"></label>
+            <label for="slide3" class="dot" aria-label="Slide 3"></label>
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="impact">
+        <h2 class="section-title glow-text">Sustainability & Impact</h2>
+        <div class="container impact-grid">
+          <div class="impact-panel glass hover-card">
+            <h3>CO₂ Saved</h3>
+            <p class="muted large">1,200 kg / month</p>
+            <div class="small-stats">
+              <div><strong>60%</strong><span>Eco rides</span></div>
+              <div><strong>30 min</strong><span>Avg daily activity</span></div>
+            </div>
+          </div>
+
+          <div class="impact-visual glass hover-card">
+            <h3>Join the movement</h3>
+            <p class="muted">Switch short car trips to bikes and reduce your carbon footprint.</p>
+            <div class="cta-row">
+              <a href="#" class="btn neon small">Get the App</a>
+              <a href="#" class="btn outline small">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer glass">
+      <div class="container footer-inner">
+        <div class="logo-small"><img src="assets/logo.svg" alt="CityCycle logo" /></div>
+        <nav class="footer-nav">
+          <a href="#features">Features</a>
+          <a href="#how">How it Works</a>
+          <a href="#impact">Impact</a>
+        </nav>
+        <div class="copyright">© 2025 CityCycle</div>
+      </div>
+    </footer>
+
+  </div><!-- /.wrapper -->
+
+</body>
+</html>
